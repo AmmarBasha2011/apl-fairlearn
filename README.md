@@ -24,7 +24,7 @@ pip install fairlearn
 
 ## الكلمات اللي بتضيفها
 
-**21 عنصراً عربياً** (الدوال: 21، الثوابت: 0).
+**20 عنصراً عربياً** (الدوال: 20، الثوابت: 0).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -47,5 +47,4 @@ pip install fairlearn
 | `عدالة_ريدوكتيونس_وتيليتي_باريتي_جاما` | `fairlearn.reductions.UtilityParity.gamma` | دالة |
 | `عدالة_ريدوكتيونس_وتيليتي_باريتي_حمّل_بيانات` | `fairlearn.reductions.UtilityParity.load_data` | دالة |
 | `عدالة_ريدوكتيونس_وتيليتي_باريتي_سيجنيد_ويغتس` | `fairlearn.reductions.UtilityParity.signed_weights` | دالة |
-| `عدالة_شو_فيرسيونس_شو_فيرسيونس` | `fairlearn.show_versions.show_versions` | دالة |
 | `عدالة_يكسيبتيونس_بيانات_فيرنيس_وارنينج` | `fairlearn.exceptions.DataFairnessWarning` | دالة |

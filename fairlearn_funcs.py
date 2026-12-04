@@ -28,7 +28,6 @@ FAIRLEARN_FUNCS = {
     "عدالة_ريدوكتيونس_وتيليتي_باريتي_جاما": "fairlearn.reductions.UtilityParity.gamma",
     "عدالة_ريدوكتيونس_وتيليتي_باريتي_حمّل_بيانات": "fairlearn.reductions.UtilityParity.load_data",
     "عدالة_ريدوكتيونس_وتيليتي_باريتي_سيجنيد_ويغتس": "fairlearn.reductions.UtilityParity.signed_weights",
-    "عدالة_شو_فيرسيونس_شو_فيرسيونس": "fairlearn.show_versions.show_versions",
     "عدالة_يكسيبتيونس_بيانات_فيرنيس_وارنينج": "fairlearn.exceptions.DataFairnessWarning",
 }
 
